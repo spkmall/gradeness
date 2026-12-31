@@ -63,24 +63,19 @@ a:hover{color:var(--gold)}
 .topbar nav{display:flex;flex-wrap:wrap;gap:18px}
 
 /* ---------- hero ---------- */
-.hero{background:var(--navy);color:var(--text-light);padding:72px 0 64px;text-align:center}
-.hero img{max-width:460px;width:72%;height:auto;margin:0 auto 28px;display:block}
-.hero h1{
-  font-family:var(--font-serif);font-weight:700;
-  font-size:clamp(2.4rem,7vw,4rem);letter-spacing:.1em;
-  margin:0 0 10px;color:var(--cream-light)
-}
-.rule{width:88px;height:2px;background:var(--gold);margin:22px auto;border:0}
-.tagline{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.05rem,2.6vw,1.45rem);color:var(--gold-light);margin:0}
-.hero p.lede{max-width:640px;margin:26px auto 0;color:#D8D2C0;font-size:1.02rem}
+.hero{background:var(--cream-light);color:var(--text-dark);padding:64px 0 56px;text-align:center;border-bottom:1px solid rgba(26,36,64,.12)}
+.hero h1{margin:0}
+.hero h1 img{max-width:520px;width:84%;height:auto;margin:0 auto;display:block}
+.rule{width:88px;height:2px;background:var(--gold);margin:30px auto 24px;border:0}
+.hero p.lede{max-width:620px;margin:0 auto;color:var(--text-dark);font-size:1.04rem}
 
 /* ---------- pillars ---------- */
-.pillars{background:var(--cream-light);border-bottom:1px solid rgba(26,36,64,.1)}
+.pillars{background:var(--navy);color:var(--text-light)}
 .pillars .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0}
-.pillar{padding:34px 22px;text-align:center;border-right:1px solid rgba(26,36,64,.1)}
+.pillar{padding:34px 22px;text-align:center;border-right:1px solid rgba(245,237,216,.16)}
 .pillar:last-child{border-right:0}
-.pillar h3{font-family:var(--font-sans);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-.pillar p{margin:0;font-size:.98rem}
+.pillar h3{font-family:var(--font-sans);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin:0 0 8px}
+.pillar p{margin:0;font-size:.98rem;color:#D8D2C0}
 
 /* ---------- sections ---------- */
 section.band{padding:66px 0;border-bottom:1px solid rgba(26,36,64,.12)}
@@ -121,7 +116,7 @@ footer a:hover{color:var(--gold-light)}
 
 @media (max-width:640px){
   body{font-size:17px}
-  .pillar{border-right:0;border-bottom:1px solid rgba(26,36,64,.1);padding:26px 16px}
+  .pillar{border-right:0;border-bottom:1px solid rgba(245,237,216,.16);padding:26px 16px}
   .hero{padding:52px 0 46px}
   section.band{padding:48px 0}
 }
@@ -143,10 +138,8 @@ footer a:hover{color:var(--gold-light)}
 
 <header class="hero">
   <div class="wrap">
-    <img src="https://mcisty.com/gradeness-lockup-horizontal.png" alt="Gradeness">
-    <h1>GRADENESS</h1>
+    <h1><img src="https://mcisty.com/gradeness-lockup-horizontal.png" alt="Gradeness — Turning Assessment into Alchemy"></h1>
     <hr class="rule">
-    <p class="tagline">Turning Assessment Into Alchemy</p>
     <p class="lede">The editorial and educational arm of MCISTY. Resources, journals and essays for teachers who are still doing the work honestly.</p>
   </div>
 </header>
