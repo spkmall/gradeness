@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gradeness — Turning Assessment into Alchemy</title>
+<meta name="description" content="Gradeness is the editorial and educational arm of MCISTY LLC: classroom resources, reflective journals, professional development and a weekly publication, written by a working teacher for working educators.">
+<link rel="canonical" href="https://gradeness.net/">
+<meta property="og:title" content="Gradeness — Turning Assessment into Alchemy">
+<meta property="og:description" content="Resources, journals and essays for working educators. An imprint of MCISTY LLC.">
+<meta property="og:url" content="https://gradeness.net/">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://mcisty.com/gradeness-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics: shared MCISTY property. Cross-domain linking must list gradeness.net
+     before this data can be trusted. See deployment notes. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37M28LP4DL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-37M28LP4DL');
+</script>
+
+<style>
+:root{
+  --navy:#1A2440;
+  --navy-deep:#131B32;
+  --gold:#B49060;
+  --gold-light:#C9A876;
+  --cream:#F5EDD8;
+  --cream-light:#FBF6E7;
+  --text-dark:#1A2440;
+  --text-light:#F5EDD8;
+  --font-serif:'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body:Georgia, 'Times New Roman', serif;
+  --font-sans:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--text-dark);
+  font-family:var(--font-body);
+  font-size:18px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+a{color:var(--navy);text-decoration-color:var(--gold);text-underline-offset:3px}
+a:hover{color:var(--gold)}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--navy-deep);color:var(--text-light);font-family:var(--font-sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;min-height:44px;padding-top:8px;padding-bottom:8px}
+.topbar a{color:var(--text-light);text-decoration:none;opacity:.82}
+.topbar a:hover{opacity:1;color:var(--gold-light)}
+.topbar nav{display:flex;flex-wrap:wrap;gap:18px}
+
+/* ---------- hero ---------- */
+.hero{background:var(--navy);color:var(--text-light);padding:72px 0 64px;text-align:center}
+.hero img{max-width:460px;width:72%;height:auto;margin:0 auto 28px;display:block}
+.hero h1{
+  font-family:var(--font-serif);font-weight:700;
+  font-size:clamp(2.4rem,7vw,4rem);letter-spacing:.1em;
+  margin:0 0 10px;color:var(--cream-light)
+}
+.rule{width:88px;height:2px;background:var(--gold);margin:22px auto;border:0}
+.tagline{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.05rem,2.6vw,1.45rem);color:var(--gold-light);margin:0}
+.hero p.lede{max-width:640px;margin:26px auto 0;color:#D8D2C0;font-size:1.02rem}
+
+/* ---------- pillars ---------- */
+.pillars{background:var(--cream-light);border-bottom:1px solid rgba(26,36,64,.1)}
+.pillars .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0}
+.pillar{padding:34px 22px;text-align:center;border-right:1px solid rgba(26,36,64,.1)}
+.pillar:last-child{border-right:0}
+.pillar h3{font-family:var(--font-sans);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.pillar p{margin:0;font-size:.98rem}
+
+/* ---------- sections ---------- */
+section.band{padding:66px 0;border-bottom:1px solid rgba(26,36,64,.12)}
+section.band:nth-of-type(even){background:var(--cream-light)}
+.eyebrow{font-family:var(--font-sans);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+h2{font-family:var(--font-serif);font-weight:600;font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 18px;line-height:1.2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:30px}
+.card{background:var(--cream);border:1px solid rgba(26,36,64,.14);border-left:3px solid var(--gold);padding:24px 26px}
+section.band:nth-of-type(even) .card{background:var(--cream)}
+.card h3{font-family:var(--font-serif);font-size:1.18rem;margin:0 0 8px}
+.card p{margin:0 0 16px;font-size:.98rem}
+.btn{
+  display:inline-block;font-family:var(--font-sans);font-size:.74rem;letter-spacing:.14em;
+  text-transform:uppercase;text-decoration:none;padding:11px 20px;
+  background:var(--navy);color:var(--cream-light);border:1px solid var(--navy)
+}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:var(--cream-light)}
+
+/* ---------- about ---------- */
+.about{background:var(--navy);color:#D8D2C0}
+.about h2{color:var(--cream-light)}
+.about .eyebrow{color:var(--gold-light)}
+.about p{max-width:720px}
+.about .dedication{font-family:var(--font-serif);font-style:italic;color:var(--gold-light);border-left:2px solid var(--gold);padding-left:20px;margin-top:28px}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-deep);color:#C9C3B2;font-size:.94rem;padding:44px 0 36px}
+footer a{color:#C9C3B2}
+footer a:hover{color:var(--gold-light)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;margin-bottom:28px}
+.fgrid h4{font-family:var(--font-sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.fgrid ul{list-style:none;margin:0;padding:0}
+.fgrid li{margin-bottom:7px}
+.legal{border-top:1px solid rgba(245,237,216,.16);padding-top:20px;font-size:.84rem;color:#9A9484}
+.legal .tag{font-family:var(--font-serif);font-style:italic;color:var(--gold-light)}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .pillar{border-right:0;border-bottom:1px solid rgba(26,36,64,.1);padding:26px 16px}
+  .hero{padding:52px 0 46px}
+  section.band{padding:48px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a href="https://mcisty.com/index.html">&larr; MCISTY</a>
+    <nav>
+      <a href="#resources">Resources</a>
+      <a href="#journals">Journals</a>
+      <a href="#development">Development</a>
+      <a href="#perspectives">Perspectives</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <img src="https://mcisty.com/gradeness-lockup-horizontal.png" alt="Gradeness">
+    <h1>GRADENESS</h1>
+    <hr class="rule">
+    <p class="tagline">Turning Assessment Into Alchemy</p>
+    <p class="lede">The editorial and educational arm of MCISTY. Resources, journals and essays for teachers who are still doing the work honestly.</p>
+  </div>
+</header>
+
+<div class="pillars">
+  <div class="wrap">
+    <div class="pillar"><h3>Structure</h3><p>Rubrics. Data. Clarity.</p></div>
+    <div class="pillar"><h3>Humanity</h3><p>Feedback. Connection. Voice.</p></div>
+    <div class="pillar"><h3>Transformation</h3><p>Turning feedback into impact.</p></div>
+    <div class="pillar"><h3>The Right Word</h3><p>At the right moment changes everything.</p></div>
+  </div>
+</div>
+
+<section class="band" id="resources">
+  <div class="wrap">
+    <p class="eyebrow">Educational Resources</p>
+    <h2>Materials built to respect teacher judgment</h2>
+    <p>Classroom-ready resources that treat teachers as adults and students as capable. Available through two storefronts.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Teachers Pay Teachers</h3>
+        <p>The Gradeness store on TPT: assessment frameworks, rubrics and classroom materials.</p>
+        <a class="btn" href="https://www.teacherspayteachers.com/store/gradeness">Visit the TPT store</a>
+      </div>
+      <div class="card">
+        <h3>TeacherStore</h3>
+        <p>The Gradeness catalog on TeacherStore.io.</p>
+        <a class="btn" href="https://teacherstore.io/store/gradeness/">Visit TeacherStore</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="journals">
+  <div class="wrap">
+    <p class="eyebrow">Reflective Journals</p>
+    <h2>Writing that earns its page count</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>French Writing Prompts Journal Bundle</h3>
+        <p>Volumes I to III in one paperback: 183 writing opportunities across 198 pages.</p>
+        <!-- TODO before launch: replace with the real Amazon author or product URL. -->
+        <a class="btn ghost" href="#" data-needs-url="amazon">Find Monsieur Fritz on Amazon</a>
+      </div>
+      <div class="card">
+        <h3>Forthcoming</h3>
+        <p>Further volumes and classroom journals are in production under the Gradeness imprint.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="development">
+  <div class="wrap">
+    <p class="eyebrow">Professional Development</p>
+    <h2>Every teacher has a story. Every story has a lesson.</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>The Educator's Perspective Project</h3>
+        <p>Gradeness invites educators, past and present, to share the experiences that shaped their professional judgment. Your experience may become someone else's lesson. Participation is voluntary, and submitting a story does not grant permission to publish it.</p>
+        <a class="btn" href="https://mcisty.com/gradeness.html#share-your-story">Share your story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="perspectives">
+  <div class="wrap">
+    <p class="eyebrow">Perspectives</p>
+    <h2>Gradeness on Substack</h2>
+    <p>A weekly editorial on the daily reality of teaching. New essays post on Thursday mornings.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>The Publication</h3>
+        <p>Essays that name the parts of teaching nobody wants to say out loud.</p>
+        <a class="btn" href="https://gradeness.substack.com">Read on Substack</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band about">
+  <div class="wrap">
+    <p class="eyebrow">About Gradeness</p>
+    <h2>Written by a working teacher, for working educators</h2>
+    <p>Gradeness is the editorial and educational arm of MCISTY. Its charge is to translate the daily reality of teaching into lessons, tools, essays and workflows that treat teachers as adults.</p>
+    <p>What that looks like in practice: a weekly Substack that names the parts of teaching nobody wants to say out loud. Journal products that respect student and teacher intelligence. AI-facing resources built to help teachers use AI thoughtfully, to sharpen their lessons without replacing their judgment.</p>
+    <p>Every essay, every tool, every workflow is authored, verified and defended in one voice.</p>
+    <p class="dedication">To the teachers who are still doing the work honestly, who still know their students' names, who still write feedback that means something. Gradeness was built for you.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Gradeness</h4>
+        <ul>
+          <li><a href="#resources">Educational Resources</a></li>
+          <li><a href="#journals">Reflective Journals</a></li>
+          <li><a href="#development">Professional Development</a></li>
+          <li><a href="#perspectives">Perspectives</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://gradeness.substack.com">Substack</a></li>
+          <li><a href="https://teacherstore.io/store/gradeness/">TeacherStore</a></li>
+          <li><a href="https://www.teacherspayteachers.com/store/gradeness">Teachers Pay Teachers</a></li>
+          <li><a href="https://mcisty.com/index.html">MCISTY</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:will@gradeness.net">will@gradeness.net</a></li>
+          <li><a href="tel:+16198322477">(619) 832-2477</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Gradeness is an imprint of MCISTY LLC.</p>
+      <p>&copy; 2026 MCISTY LLC &nbsp;&middot;&nbsp; <span class="tag">Turning Assessment into Alchemy</span></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
